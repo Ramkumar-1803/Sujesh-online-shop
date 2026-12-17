@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sujesh, kapdon ki online dukaan</title>
+<meta name="claude:search" content="An online clothing shop for Sujesh in Hindi and English. Shoppers search products, fill a cart and order on WhatsApp; the owner uploads and manages products. Black and white design.">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Mukta:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <img src="logo.webp" alt="Sujesh">
+    <button id="lang"></button>
+    <button id="cartBtn"></button>
+    <button id="addBtn" hidden></button>
+    <button id="setBtn" hidden></button>
+    <button id="ordBtn" hidden></button>
+</header>
+<main>
+    <div class="hero">
+        <img src="logo.webp" alt="">
+        <h1 data-t="tag"></h1>
+    </div>
+<div class="row">
+    <input id="q" type="search" style="flex:1">
+    <div id="cats" class="row"></div>
+</div>
+<div id="grid"></div>
+<p id="msg" class="mut" role="status"></p>
+<h2 data-t="visit"></h2>
+<p id="info" class="mut" style="white-space:pre-line"></p>
+</main>
+<dialog id="dlg">
+    <div id="body"></div>
+    <button id="close" style="margin-top:12px"></button>
+</dialog>
+<p style="text-align:center;padding:24px">
+    <button id="login">Owner login</button>
+</p>
+<script type="module" src="script.js"></script>
+</body>
+</html>
